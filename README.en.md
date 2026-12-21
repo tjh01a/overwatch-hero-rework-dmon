@@ -12,6 +12,42 @@ This repository holds the rework proposal for **D.Mon**, the Tank hero in Overwa
 
 ---
 
+## 1. Pain Points
+
+> Organized in the order: first-person control UI → gameplay and mechanics.
+
+### 1.1 First-Person Control UI Issues
+
+> Evidence: in-game first-person screenshots (training range, idle state). The three points below are about model and animation presentation, not numbers.
+
+![Annotated first-person control UI issues: the dark block at the top blocks the view, the left hand is always visible at the bottom-left, and the energy blade and sword-holding pose fill the right edge of the screen](images/evidence/evidence-fpv-ui-annotated-01.png)
+
+#### Issue 1: The dark canopy piece at the top blocks the view
+
+- **What happens**: while idling in first person, a dark mech-cockpit piece hangs down from the top center of the screen, sitting right over the main view area above the crosshair.
+- **Comparison**: both D.Mon and D.Va are designed to be piloted from inside a mech cockpit; in D.Va's first-person view, the cockpit structure does not reach into the view or interfere with the screen.
+- **Problem**: this dark block obstructs the view and interferes with aiming and spotting targets.
+
+#### Issue 2: The left hand is always visible at the bottom-left while idle
+
+- **What happens**: when not attacking or using an ability — in the idle state — D.Mon's left hand (mech gauntlet) stays visible in the bottom-left corner of the screen.
+- **Comparison**: the general design for other Overwatch heroes is that the left hand is hidden from view when not attacking or using an ability; heroes that need left-hand motion only show it briefly while casting an ability or playing an attack animation.
+- **Problem**: a left hand permanently on screen during idle looks very unnatural, and the animation quality is poor.
+
+#### Issue 3: The right-hand sword pose looks odd — wrist plus the entire energy blade are on screen
+
+- **What happens**: the right-hand sword pose does not match the normal sword-holding pose seen in the third-person animation; it looks more like the arm is turned inward, with the elbow tucked in — an odd feeling. Almost the entire right edge of the screen, top to bottom, is occupied by the green energy blade; the whole wrist plus the blade are inside the frame.
+- **How it should look**: with a normal sword-holding pose, only the blade tip should enter the screen.
+- **Problem**: the pose looks awkward, and the blade blocks the right side of the view.
+
+**Comparison: same mech-cockpit first person**
+
+| D.Va (mech-cockpit first person) | D.Mon (mech-cockpit first person) |
+| --- | --- |
+| ![D.Va first person: the cockpit does not block the center of the screen](images/evidence/evidence-fpv-dva-01.png) | ![D.Mon first person: dark block at top, left hand at bottom-left, energy blade at right](images/evidence/evidence-fpv-ui-01.png) |
+
+---
+
 - Overwatch and all related characters, images, and trademarks are the property of Blizzard Entertainment.
 
 *Author: tangjunhao*
