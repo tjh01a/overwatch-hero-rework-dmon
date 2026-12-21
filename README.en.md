@@ -80,6 +80,59 @@ This repository holds the rework proposal for **D.Mon**, the Tank hero in Overwa
 
 ---
 
+## 3. Energy Mechanic and Weapon Changes
+
+### 3.1 Energy Mechanic
+
+- **All abilities are driven by energy**: the new D.Mon introduces "energy"; every ability is driven by energy, and **energy replaces ammo**.
+- **How energy recovers**:
+  - **Passive regeneration**: energy naturally regenerates over time.
+  - **Right-click hits build energy**: hitting enemies with the right-click Plasma Saber builds extra energy.
+- **Empty = overheat (Orisa-style)**: if the player holds LMB without releasing until the shots (energy) run out, D.Mon enters a **2-second cooldown**, during which energy slowly recovers to full — similar to Orisa's weapon overheat mechanic.
+
+### 3.2 Left / Right Click Changes
+
+| Input | After rework | Notes |
+| --- | --- | --- |
+| **LMB (primary fire)** | **Hand cannon** (working name) | Raises the left hand to fire plasma bullets, reusing the live ability "Fusion Repeater (E)"; each shot **consumes energy** |
+| **RMB (secondary fire)** | **Plasma Saber attack** | Uses the live Plasma Saber |
+
+### 3.3 Handling Rules
+
+- **LMB and RMB cannot be used at the same time**: pressing both simultaneously will not let D.Mon swing the Plasma Saber while firing the hand cannon.
+- **Firing the hand cannon**: press LMB → raise the left hand and fire the hand cannon, draining the energy bar; **releasing LMB cancels** the hand cannon fire.
+- **Recovery animation**: after releasing LMB there is a recovery — the left hand must be lowered before the right-click Plasma Saber can swing again.
+- **Empty = overheat**: holding LMB without releasing until empty → 2-second cooldown, during which energy slowly recovers to full (see 3.1).
+
+---
+
+## 4. Live Kit at a Glance
+
+> From in-game hero info panel screenshots and third-person gameplay footage.
+
+![Live D.Mon hero info panel: hero and weapons, abilities, passives, ultimate, perks](images/evidence/evidence-kit-panel-01.png)
+
+| Item | Live version |
+| --- | --- |
+| **Hero stats** | Health 675 (including armor); move speed 5.5; ammo 40; role: Tank |
+| **Plasma Saber** | Fast energy melee weapon |
+| **Portable Fusion Repeater** | Heavy machine gun |
+| **Power Barrier** | Hold RMB to deploy a frontal energy barrier |
+| **Propulsors (Left Shift)** | Consumes fuel to surge in any horizontal direction |
+| **Fusion Repeater (E)** | Activates a rapid-fire machine gun |
+| **Surging Strike** | After deploying Power Barrier, dash forward to damage enemies and knock them back |
+| **Limit Break (Q)** | Unleashes a sweeping slash that grants self overhealth and amplifies damage taken by enemies |
+| **Call Mech** | Reassembles the mech |
+| **Passive · Eject!** | When the mech is destroyed, D.Mon ejects from it |
+| **Minor Perk · Beast Within** | Plasma Saber hits heal Power Barrier by 40 health |
+| **Minor Perk · MEKA Mobility** | While holding Power Barrier, Propulsors fuel cost is reduced by 30% |
+| **Major Perk · Overstrike** | Surging Strike gains 125% lifesteal |
+| **Major Perk · Focused Fusion** | Fusion Repeater fires stronger shots with no spread at a slower rate |
+
+![Live D.Mon third-person gameplay: Plasma Saber and Power Barrier](images/evidence/evidence-gameplay-01.png)
+
+---
+
 - Overwatch and all related characters, images, and trademarks are the property of Blizzard Entertainment.
 
 *Author: tangjunhao*
