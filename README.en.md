@@ -61,6 +61,25 @@ This repository holds the rework proposal for **D.Mon**, the Tank hero in Overwa
 
 ---
 
+## 2. Rework Direction
+
+> **In one sentence**: built around D.Mon's mobility and around getting the most out of both weapons — the **Fusion Repeater** and the **Plasma Saber** — the rework gives D.Mon a brand-new **energy mechanic**: energy replaces ammo, turning D.Mon into a tank hero whose player must manage her energy — mobile and agile.
+
+### 2.1 Three Core Points
+
+| Core point | What it means |
+| --- | --- |
+| **Mobility** | The rework builds on D.Mon's mobility and fixes the live problem of being stuck to the ground with no vertical mobility |
+| **Both weapons must shine** | The gun (Fusion Repeater) and the Plasma Saber must not leave one of them useless — the rework gives both weapons room to perform |
+| **A brand-new energy mechanic** | **Energy replaces ammo**: there is no traditional ammunition; the player must actively manage energy |
+
+### 2.2 Reworked Identity
+
+- A tank hero that **requires the player to manage energy**.
+- Mobile and agile: power comes from energy management, positioning, and switching between the two weapons — not just from stacking armor and shields.
+
+---
+
 - Overwatch and all related characters, images, and trademarks are the property of Blizzard Entertainment.
 
 *Author: tangjunhao*
