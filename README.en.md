@@ -46,6 +46,19 @@ This repository holds the rework proposal for **D.Mon**, the Tank hero in Overwa
 | --- | --- |
 | ![D.Va first person: the cockpit does not block the center of the screen](images/evidence/evidence-fpv-dva-01.png) | ![D.Mon first person: dark block at top, left hand at bottom-left, energy blade at right](images/evidence/evidence-fpv-ui-01.png) |
 
+### 1.2 Gameplay and Mechanics Pain Points
+
+#### Issue 4: No vertical mobility — inconsistent with the mech-style identity, can't take high ground
+
+- **What happens**: D.Mon's mech can only move along the ground and has no way to claim high ground.
+- **Comparison**: for a mech hero, players generally expect D.Va-style omnidirectional flight; being stuck to the ground does not fit the mech-style design shared with D.Va.
+- **Problem**: lacking vertical mobility, D.Mon cannot contest elevated positions, and the sense of space and pressure a mech should bring never shows.
+
+#### Issue 5: Tankiness and ally protection fall short of D.Va, and there is no standout mechanic
+
+- **What happens**: although D.Mon has plenty of armor and a right-click shield, players report that her actual tankiness and ability to protect teammates are still worse than D.Va's.
+- **Consequence**: the hero has no memorable standout mechanic, so her strength is tied entirely to numbers — **high numbers mean a high win rate; once the numbers drop, the win rate drops with them**.
+
 ---
 
 - Overwatch and all related characters, images, and trademarks are the property of Blizzard Entertainment.
