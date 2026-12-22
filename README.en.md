@@ -85,24 +85,39 @@ This repository holds the rework proposal for **D.Mon**, the Tank hero in Overwa
 ### 3.1 Energy Mechanic
 
 - **All abilities are driven by energy**: the new D.Mon introduces "energy"; every ability is driven by energy, and **energy replaces ammo**.
-- **How energy recovers**:
-  - **Passive regeneration**: energy naturally regenerates over time.
-  - **Right-click hits build energy**: hitting enemies with the right-click Plasma Saber builds extra energy.
-- **Empty = overheat (Orisa-style)**: if the player holds LMB without releasing until the shots (energy) run out, D.Mon enters a **2-second cooldown**, during which energy slowly recovers to full — similar to Orisa's weapon overheat mechanic.
+- **Energy cap**: **100 energy** by default (all numbers in this section are provisional placeholders and may be adjusted later).
+- **Energy consumption**: each right-click hand cannon shot consumes energy; a full 100 energy fires **25 shots** in one go (about 4 energy per shot).
+- **Energy recovery**:
+  - **Auto-recovery after stopping fire**: **1 second** after you stop firing, energy starts regenerating automatically (like auto-reloading bullets).
+  - **Plasma Saber hits charge energy**: each left-click Plasma Saber hit restores **5 shots' worth** of energy (about 20 energy).
+- **Empty = recharge lockout (Orisa-style overheat mechanic)**:
+  - Holding the hand cannon without releasing until energy drops from 100 all the way to 0 → enters a **5-second recharge**: energy fills from 0 to 100 over 5 seconds, and you **cannot fire again until it is full**.
+  - **As long as even 1 energy remains, no lockout is triggered.**
 
 ### 3.2 Left / Right Click Changes
 
 | Input | After rework | Notes |
 | --- | --- | --- |
-| **LMB (primary fire)** | **Hand cannon** (working name) | Raises the left hand to fire plasma bullets, reusing the live ability "Fusion Repeater (E)"; each shot **consumes energy** |
-| **RMB (secondary fire)** | **Plasma Saber attack** | Uses the live Plasma Saber |
+| **LMB (primary fire)** | **Plasma Saber** | Uses the live Plasma Saber swing; hitting enemies charges energy (+5 shots per hit) |
+| **RMB (secondary fire)** | **Hand cannon** (working name) | Raises the left hand to fire plasma bullets, reusing the live ability "Fusion Repeater (E)"; firing **consumes energy** |
 
 ### 3.3 Handling Rules
 
 - **LMB and RMB cannot be used at the same time**: pressing both simultaneously will not let D.Mon swing the Plasma Saber while firing the hand cannon.
-- **Firing the hand cannon**: press LMB → raise the left hand and fire the hand cannon, draining the energy bar; **releasing LMB cancels** the hand cannon fire.
-- **Recovery animation**: after releasing LMB there is a recovery — the left hand must be lowered before the right-click Plasma Saber can swing again.
-- **Empty = overheat**: holding LMB without releasing until empty → 2-second cooldown, during which energy slowly recovers to full (see 3.1).
+- **Firing the hand cannon**: hold RMB → raise the left hand and fire the hand cannon, draining the energy bar; **releasing RMB cancels** the hand cannon fire.
+- **Recovery animation**: after releasing RMB there is a recovery — the left hand must be lowered before the left-click Plasma Saber can swing again.
+- **Empty = recharge lockout**: holding RMB without releasing until energy hits 0 → 5-second recharge lockout, and you cannot fire again until it is full (see 3.1).
+
+### 3.4 Right-Click "Hand Cannon" Ability Description (in-game panel style)
+
+> **Hand cannon** (working name): Raises the left hand to fire a continuous stream of plasma bullets; firing consumes energy. Energy recovers automatically after you stop firing; if energy is fully depleted, you must wait for it to refill before firing again. Plasma Saber hits charge energy; the Plasma Saber cannot be used while firing.
+
+**Notes (for design / implementation):**
+
+- The hand cannon reuses the firing presentation of the live ability "Fusion Repeater (E)", but it is no longer a countdown + cooldown ability — it is driven by energy: as long as you have energy you can keep firing, and energy starts auto-refilling 1 second after you stop.
+- Holding fire without releasing until energy is empty is the worst way to use it (5-second recharge lockout); weaving in Plasma Saber hits to recharge energy avoids the lockout — encouraging players to switch back and forth between shooting and slashing.
+- After releasing RMB, wait for the left hand to be lowered (recovery ends) before the left-click Plasma Saber can swing.
+- Converted from the current placeholder numbers: 4 energy per shot; after stopping fire, 20 energy per second; each Plasma Saber hit restores 20 energy; the 5-second recharge after emptying is also 20 energy per second.
 
 ---
 
@@ -130,6 +145,10 @@ This repository holds the rework proposal for **D.Mon**, the Tank hero in Overwa
 | **Major Perk · Focused Fusion** | Fusion Repeater fires stronger shots with no spread at a slower rate |
 
 ![Live D.Mon third-person gameplay: Plasma Saber and Power Barrier](images/evidence/evidence-gameplay-01.png)
+
+![Live Fusion Repeater (E) gameplay: left hand raised for continuous fire](images/evidence/evidence-fusion-repeater-e-01.png)
+
+![Live Plasma Saber swing gameplay: a sweeping green energy arc](images/evidence/evidence-plasma-saber-swing-01.png)
 
 ---
 
