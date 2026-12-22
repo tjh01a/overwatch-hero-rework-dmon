@@ -20,12 +20,31 @@
 | --- | --- |
 | ![Live kit](images/evidence/evidence-kit-panel-01.png) | ![Reworked kit](images/demo/demo-rework-kit-overview-01.png) |
 
-> Left: the current in-game hero info page. Right: how the kit looks with this proposal's changes applied to the ability panel. Live gameplay footage for each ability follows its entry in 1.3.
+> Left: the current in-game hero info page. Right: how the kit looks with this proposal's changes applied to the ability panel. Live gameplay footage for each ability follows its entry in 1.4.
 
-### 1.2 Change Summary
+### 1.2 First-Person View Fixes
+
+> Addresses pain points 1–3. The three items below are **model and animation presentation** fixes, not number changes.
+
+![Annotated first-person control UI issues: the dark block at the top blocks the view, the left hand is always visible at the bottom-left, and the energy blade and sword-holding pose fill the right edge of the screen](images/evidence/evidence-fpv-ui-annotated-01.png)
+
+| Item | Live | After rework |
+| --- | --- | --- |
+| **Dark canopy piece at the top (pain point 1)** | While idling in first person, a dark mech-cockpit piece hangs down from the top center of the screen, sitting right over the main view area above the crosshair and interfering with aiming and spotting | **No longer blocks the view**: the piece is moved out of the frame in first person so the cockpit structure does not reach into the view (same as D.Va's mech-cockpit first person) |
+| **Left hand (pain point 2)** | When not attacking or using an ability — in the idle state — the left hand (mech gauntlet) stays visible in the bottom-left corner, which looks very unnatural | **Hidden while idle**: the left hand is hidden from view when not attacking or using an ability, appearing only when left-hand motion is needed (e.g. raising the left hand to fire the RMB hand cannon and lowering it on release), matching the general design of other Overwatch heroes |
+| **Right-hand sword pose (pain point 3)** | The pose looks like the arm is turned inward with the elbow tucked in, not matching the normal sword-holding pose in the third-person animation; almost the entire right edge of the screen is occupied by the green energy blade, with the whole wrist plus the blade in frame | **Normal sword-holding pose**: changed to a natural pose matching the third-person animation; **only the blade tip enters the screen**, no longer filling the right side or blocking the view |
+
+**Comparison: same mech-cockpit first person**
+
+| D.Va (mech-cockpit first person; cockpit does not block the view) | D.Mon live (dark block at top, left hand at bottom-left, energy blade at right) |
+| --- | --- |
+| ![D.Va first person: the cockpit does not block the center of the screen](images/evidence/evidence-fpv-dva-01.png) | ![D.Mon first person: dark block at top, left hand at bottom-left, energy blade at right](images/evidence/evidence-fpv-ui-01.png) |
+
+### 1.3 Change Summary
 
 | Item | Live | After rework | Pain points addressed | Design rationale |
 | --- | --- | --- | --- | --- |
+| First-person view (model / animation) | Dark canopy piece blocks the view while idle; left hand stays at the bottom-left; right-hand sword pose looks awkward with the whole energy blade filling the right side | **Remove the dark block** (cockpit does not reach into view); **hide the left hand while idle** (shows only for left-hand actions); **normal sword-holding pose with only the blade tip on screen** | Pain points 1, 2, 3 | A clean first-person view that doesn't block the crosshair or the right side; mech-cockpit view consistent with D.Va and the general hero design |
 | Plasma Saber (LMB, primary fire) | Roles of the two side arms unclear; LMB is the Portable Fusion Repeater (heavy machine gun, 40 ammo) | **Plasma Saber becomes the LMB primary attack** (uses the live weapon); hitting enemies charges the hand cannon: each hit restores the energy of **5 shots** (about 20 energy, provisional); while holding the shield, LMB triggers the live "Surging Strike" | Pain point 5 | Makes the melee weapon the actual main weapon: hits charge energy, melee and ranged feed into each other, both weapons have a purpose |
 | Hand cannon (RMB, secondary fire, working name) | RMB is Power Barrier; the live E "Fusion Repeater" is a rapid-fire machine gun with a countdown + cooldown | **RMB becomes the hand cannon** (raises the left hand to fire plasma bullets, reusing the live E firing): consumes energy; auto-recovers **1 s** after stopping; emptying energy triggers a **5 s recharge** (0 → 100); releasing RMB has a recovery; mutually exclusive with LMB | Pain point 5 | Introduces the core "energy replaces ammo" mechanic so the player actively manages energy instead of waiting on cooldowns |
 | Power Barrier (hold E) | RMB: hold RMB to deploy a frontal energy barrier | **Moved from RMB to E**; animation unchanged; hold to raise, release to lower; **650 shield health**, recovers automatically after lowering, broken shield goes on cooldown — **same mechanics and values as live, no energy involved** | — | Frees RMB for the hand cannon; the shield keeps its live handling with no extra changes |
@@ -37,7 +56,7 @@
 | Major perk · Overstrike (removed) | Surging Strike gains 125% lifesteal | **Removed** | — | Conflicts with "Surging Strike stays as live"; removed in this proposal |
 | Unchanged | Portable Fusion Repeater (live LMB weapon), passives "Eject!" "Call Mech" "role: Tank", minor perk "Beast Within", major perk "Focused Fusion" | Keep live version | — | — |
 
-### 1.3 Ability-by-Ability Details (with Demos)
+### 1.4 Ability-by-Ability Details (with Demos)
 
 #### ① Plasma Saber (LMB)
 
@@ -119,7 +138,7 @@
 | Major (level 3) | Focused Fusion | Unchanged | Fusion Repeater fires stronger shots with no spread at a slower rate |
 | Major (level 3) | ~~Overstrike~~ | **Removed** | The old effect "Surging Strike gains 125% lifesteal" is removed |
 
-### 1.4 Energy Mechanic (Provisional Numbers)
+### 1.5 Energy Mechanic (Provisional Numbers)
 
 - **Energy replaces ammo**: the rework introduces "energy", currently consumed by the right-click hand cannon; Power Barrier keeps the live shield mechanic (no energy), and Propulsors keep the live fuel.
 - **Energy cap**: **100 energy** by default (numbers in this section are provisional placeholders and may be adjusted later).
@@ -132,7 +151,7 @@
   - **As long as even 1 energy remains, no lockout is triggered.**
 - **Mutual exclusion**: right-click hand cannon / left-click Plasma Saber / hold-E Power Barrier — only one of the three can be used at a time; while shielding, LMB can only chain into "Surging Strike"; the three can be used during Shift mobility (high jump, aerial flight) but remain mutually exclusive.
 
-### 1.5 What Stays Unchanged
+### 1.6 What Stays Unchanged
 
 - Power Barrier's shield mechanic and values (650 shield health, auto-recovery after lowering, broken shield goes on cooldown), Surging Strike itself, Propulsors' live mechanics and values, Limit Break itself, passives "Eject!" "Call Mech" "role: Tank", minor perk "Beast Within", major perk "Focused Fusion" all keep the live version.
 - The live LMB weapon "Portable Fusion Repeater" no longer appears as a weapon; its firing is reused as the RMB hand cannon.
@@ -141,11 +160,12 @@
 
 ## 2. At a Glance
 
-- **Direction in one sentence**: built around D.Mon's **mobility** and around getting the most out of both weapons — the **Plasma Saber** and the **hand cannon** — the rework gives D.Mon a brand-new **energy mechanic**: energy replaces ammo, turning her into a tank hero that requires energy management and rewards mobility and skill.
-- **Core changes**: LMB and RMB swap (Plasma Saber on LMB, hand cannon on RMB); the shield moves from RMB to E and keeps the live version; Shift keeps the live version plus a new high jump / diagonal flight; new minor perk "Energy Surge", MEKA Mobility moves up to major, "Overstrike" removed.
+- **Direction in one sentence**: built around D.Mon's **mobility** and around getting the most out of both weapons — the **Plasma Saber** and the **hand cannon** — the rework gives D.Mon a brand-new **energy mechanic**: energy replaces ammo, turning her into a tank hero that requires energy management and rewards mobility and skill; it also fixes the first-person view obstruction and sword-pose issues.
+- **Core changes**: first-person view fixes (remove the top dark block, hide the left hand while idle, normal sword-holding pose); LMB and RMB swap (Plasma Saber on LMB, hand cannon on RMB); the shield moves from RMB to E and keeps the live version; Shift keeps the live version plus a new high jump / diagonal flight; new minor perk "Energy Surge", MEKA Mobility moves up to major, "Overstrike" removed.
 
-| Ability | Live in one sentence | After rework in one sentence | Change type |
+| Item | Live in one sentence | After rework in one sentence | Change type |
 | --- | --- | --- | --- |
+| First-person view (model / animation) | Dark block blocks the view; left hand stays at the bottom-left while idle; right-hand sword pose looks awkward with the whole blade filling the right side | Remove the top dark block; hide the left hand while idle (shows only for left-hand actions); normal sword-holding pose with only the blade tip on screen | Modified |
 | Portable Fusion Repeater (LMB) | Heavy machine gun, 40 ammo | No longer appears as a weapon; its firing becomes the RMB hand cannon | Removed |
 | Plasma Saber (LMB) | Fast energy melee weapon | Becomes the LMB primary attack; hits charge the hand cannon (5 shots' worth of energy per hit) | Reworked |
 | Hand cannon (RMB, working name) | Corresponds to live E "Fusion Repeater": activate rapid-fire machine gun | RMB raises the left hand to fire plasma bullets, consuming energy; auto-recovers 1 s after stopping; 5 s recharge when emptied; mutually exclusive with LMB | Reworked (moved from E) |
@@ -159,39 +179,9 @@
 
 ## 3. Pain Points
 
-> Organized in the order: first-person control UI → gameplay and mechanics.
+> The first-person UI pain points 1–3 (top dark block, left hand always visible while idle, sword pose) — their screenshots and fixes are placed up front in [1.2 First-Person View Fixes](#12-first-person-view-fixes). The gameplay and mechanics pain points follow below.
 
-### 3.1 First-Person Control UI Issues
-
-> Evidence: in-game first-person screenshots (training range, idle state). The three points below are about model and animation presentation, not numbers.
-
-![Annotated first-person control UI issues: the dark block at the top blocks the view, the left hand is always visible at the bottom-left, and the energy blade and sword-holding pose fill the right edge of the screen](images/evidence/evidence-fpv-ui-annotated-01.png)
-
-#### Pain point 1: The dark canopy piece at the top blocks the view
-
-- **What happens**: while idling in first person, a dark mech-cockpit piece hangs down from the top center of the screen, sitting right over the main view area above the crosshair.
-- **Comparison**: both D.Mon and D.Va are designed to be piloted from inside a mech cockpit; in D.Va's first-person view, the cockpit structure does not reach into the view or interfere with the screen.
-- **Problem**: this dark block obstructs the view and interferes with aiming and spotting targets.
-
-#### Pain point 2: The left hand is always visible at the bottom-left while idle
-
-- **What happens**: when not attacking or using an ability — in the idle state — D.Mon's left hand (mech gauntlet) stays visible in the bottom-left corner of the screen.
-- **Comparison**: the general design for other Overwatch heroes is that the left hand is hidden from view when not attacking or using an ability; heroes that need left-hand motion only show it briefly while casting an ability or playing an attack animation.
-- **Problem**: a left hand permanently on screen during idle looks very unnatural, and the animation quality is poor.
-
-#### Pain point 3: The right-hand sword pose looks odd — wrist plus the entire energy blade are on screen
-
-- **What happens**: the right-hand sword pose does not match the normal sword-holding pose seen in the third-person animation; it looks more like the arm is turned inward, with the elbow tucked in — an odd feeling. Almost the entire right edge of the screen, top to bottom, is occupied by the green energy blade; the whole wrist plus the blade are inside the frame.
-- **How it should look**: with a normal sword-holding pose, only the blade tip should enter the screen.
-- **Problem**: the pose looks awkward, and the blade blocks the right side of the view.
-
-**Comparison: same mech-cockpit first person**
-
-| D.Va (mech-cockpit first person) | D.Mon (mech-cockpit first person) |
-| --- | --- |
-| ![D.Va first person: the cockpit does not block the center of the screen](images/evidence/evidence-fpv-dva-01.png) | ![D.Mon first person: dark block at top, left hand at bottom-left, energy blade at right](images/evidence/evidence-fpv-ui-01.png) |
-
-### 3.2 Gameplay and Mechanics Pain Points
+### 3.1 Gameplay and Mechanics Pain Points
 
 #### Pain point 4: No vertical mobility — inconsistent with the mech-style identity, can't take high ground
 
@@ -210,13 +200,14 @@
 
 ### 4.1 Direction (one sentence)
 
-Built around D.Mon's **mobility** and around getting the most out of both weapons — the **Plasma Saber** and the **hand cannon** (reusing the live "Fusion Repeater") — the rework gives D.Mon a brand-new **energy mechanic**: energy replaces ammo, turning D.Mon into a tank hero whose player must manage her energy — mobile and agile.
+Built around D.Mon's **mobility** and around getting the most out of both weapons — the **Plasma Saber** and the **hand cannon** (reusing the live "Fusion Repeater") — the rework gives D.Mon a brand-new **energy mechanic**: energy replaces ammo, turning D.Mon into a tank hero whose player must manage her energy — mobile and agile; it also brings the first-person control UI back in line with the general design of other heroes.
 
 ### 4.2 Goals (by priority)
 
-1. **Mobility**: Propulsors keep the live horizontal surge and add a high jump and diagonal flight — reach high ground, chase targets.
-2. **Both weapons must shine**: LMB Plasma Saber hits charge the hand cannon; RMB hand cannon spends energy for damage; the two weapons form a loop.
-3. **A brand-new energy mechanic**: energy replaces ammo, requiring the player to actively manage energy (recovery after stopping, recharge when emptied, energy on melee hits).
+1. **First-person control UI**: remove the dark block that blocks the view; hide the left hand while idle and show it only for left-hand actions; use a normal sword-holding pose with only the blade tip on screen.
+2. **Mobility**: Propulsors keep the live horizontal surge and add a high jump and diagonal flight — reach high ground, chase targets.
+3. **Both weapons must shine**: LMB Plasma Saber hits charge the hand cannon; RMB hand cannon spends energy for damage; the two weapons form a loop.
+4. **A brand-new energy mechanic**: energy replaces ammo, requiring the player to actively manage energy (recovery after stopping, recharge when emptied, energy on melee hits).
 
 ### 4.3 Principles / What We Deliberately Don't Do
 
